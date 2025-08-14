@@ -19,7 +19,7 @@ To review, analyze, and manage all installed browser extensions in **Google Chro
 - **Method 2:** Directly enter `chrome://extensions/` in the address bar.
 
 **Screenshot:**
-
+https://github.com/tanishac23/browser-extension-security-audit/blob/main/MenuPath_toExtension.png
 
 ---
 
@@ -28,7 +28,7 @@ To review, analyze, and manage all installed browser extensions in **Google Chro
 - Verified the name, developer, permissions, and last updated date for each extension.
 
 **Screenshot:**
-- ![All Extensions Before Removal](SS3_Extensions_Before_Removal.png)
+-https://github.com/tanishac23/browser-extension-security-audit/blob/main/MyExtensions.png
 
 ---
 
@@ -55,11 +55,12 @@ To review, analyze, and manage all installed browser extensions in **Google Chro
 | Web Timer (example)        | Track website usage                             | Not needed                             | Removed  |
 
 **Screenshots:**
-- ![Extension 1 Details](SS4_ExtensionName1_Details.png)
-- ![Extension 1 Reviews](SS4b_ExtensionName1_Reviews.png)
-- ![Extension 2 Details](SS5_ExtensionName2_Details.png)
-- ![Extension 2 Reviews](SS5b_ExtensionName2_Reviews.png)
-
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/Colorzilla_Details.png
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/Colorzilla_Reviews.png
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/DarkReader_Details.png
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/VPNforChorme_Details.png
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/VPNforChorme_Details.png
+  
 ---
 
 ### **Step 4: Identify and Remove Suspicious/Unnecessary Extensions**
@@ -70,8 +71,9 @@ To review, analyze, and manage all installed browser extensions in **Google Chro
   - Negative user feedback
 
 **Screenshot:**
-- ![Extensions After Removal](SS7_Extensions_After_Removal.png)
-
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/Removing_UnwantedEx.png
+- https://github.com/tanishac23/browser-extension-security-audit/blob/main/After_RemovalUnwantedExtension.png
+  
 ---
 
 ### **Step 5: Restart Browser & Check Performance**
